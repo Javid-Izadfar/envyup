@@ -1,0 +1,41 @@
+{
+  "name": "envyup",
+  "version": "0.1.0",
+  "description": "Safe environment variable validation without surprises",
+  "type": "module",
+  "author": "javid.izadfar",
+  "license": "MIT",
+  "keywords": [
+    "env",
+    "validation",
+    "config",
+    "yup"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "envyup": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "consola": "^3.4.0",
+    "dotenv": "^16.4.7",
+    "jiti": "^2.4.2",
+    "yup": "^1.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.3"
+  }
+}
