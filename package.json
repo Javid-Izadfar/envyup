@@ -11,6 +11,11 @@
     "config",
     "yup"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BimeBazar/envyup.git"
+  },
+  "homepage": "https://github.com/BimeBazar/envyup.git",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
